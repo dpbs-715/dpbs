@@ -72,6 +72,18 @@ export const homeCopy: Record<Language, HomeCopy> = {
     projectsTitle: 'Projects',
     projects: [
       {
+        title: 'Picket',
+        href: 'https://github.com/dpbs-715/Picket',
+        description:
+          'An open-source macOS workbench built with Tauri 2 (Rust), React, and TypeScript. AI-assisted C-Push groups selected changes into focused commits, writes commit messages, and pushes while preserving unselected local changes. Picket also manages local development services and streams their logs.',
+      },
+      {
+        title: 'Skills',
+        href: 'https://github.com/dpbs-715/skills',
+        description:
+          'A personal rules and skills repository for AI coding agents. It separates durable engineering rules, task-triggered skill packages, upstream documentation sources, vendored skills, and TypeScript scripts for syncing and linking skills into local agent directories.',
+      },
+      {
         title: 'Vunio',
         href: 'https://github.com/dpbs-715/vunio',
         description:
@@ -94,12 +106,6 @@ export const homeCopy: Record<Language, HomeCopy> = {
         href: 'https://github.com/dpbs-715/XSwitch',
         description:
           'A server-local Xray subscription switching panel built with Next.js, React, and TypeScript. It refreshes subscriptions, parses vmess, vless, trojan, and ss nodes, checks TCP latency, writes selected outbound config with backups, and restarts Xray safely.',
-      },
-      {
-        title: 'Skills',
-        href: 'https://github.com/dpbs-715/skills',
-        description:
-          'A personal rules and skills repository for AI coding agents. It separates durable engineering rules, task-triggered skill packages, upstream documentation sources, vendored skills, and TypeScript scripts for syncing and linking skills into local agent directories.',
       },
       {
         title: 'DPBS Resume Site',
@@ -131,6 +137,12 @@ export const homeCopy: Record<Language, HomeCopy> = {
     skills,
     projectsTitle: '项目',
     projects: [
+      {
+        title: 'Picket',
+        href: 'https://github.com/dpbs-715/Picket',
+        description:
+          '一个基于 Tauri 2（Rust）、React 和 TypeScript 的开源 macOS 开发工作台。AI 辅助的 C-Push 会把勾选的改动拆成多次提交、生成提交说明并推送，保留未选中的本地改动。还可以集中启停本地开发服务、查看实时日志。',
+      },
       {
         title: 'Vunio',
         href: 'https://github.com/dpbs-715/vunio',
