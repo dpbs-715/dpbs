@@ -150,16 +150,22 @@ export const homeCopy: Record<Language, HomeCopy> = {
           '一个基于 Tauri 2（Rust）、React 和 TypeScript 的开源 macOS 开发工作台。AI 辅助的 C-Push 会把勾选的改动拆成多次提交、生成提交说明并推送，保留未选中的本地改动。还可以集中启停本地开发服务、查看实时日志。',
       },
       {
-        title: 'Vunio',
-        href: 'https://github.com/dpbs-715/vunio',
+        title: 'Skills',
+        href: 'https://github.com/dpbs-715/skills',
         description:
-          '一个 Vue 3.5 + TypeScript 组件库模板，围绕 Turborepo、pnpm、VitePress 文档、共享 hooks、directives、utilities、lint 预设、changesets 和发包流程构建。',
+          '一个面向 AI coding agents 的个人规则与技能仓库，将长期工程规则、任务触发型 skill packages、上游文档源、vendored skills，以及用于同步和链接本地 agent 技能目录的 TypeScript 脚本分层管理。',
       },
       {
         title: 'AskFlow',
         href: 'https://github.com/dpbs-715/AskFlow',
         description:
           '一个基于 Vue、TypeScript、Hono 和 SQLite 的团队评审工具。发起人通过命令行预览并发布确认单，参与者打开链接就能独立作答。发起人可以逐题对比意见、采纳答复，并沿用原链接继续追问。',
+      },
+      {
+        title: 'Vunio',
+        href: 'https://github.com/dpbs-715/vunio',
+        description:
+          '一个 Vue 3.5 + TypeScript 组件库模板，围绕 Turborepo、pnpm、VitePress 文档、共享 hooks、directives、utilities、lint 预设、changesets 和发包流程构建。',
       },
       {
         title: 'AI Design',
@@ -178,12 +184,6 @@ export const homeCopy: Record<Language, HomeCopy> = {
         href: 'https://github.com/dpbs-715/XSwitch',
         description:
           '一个运行在服务器本地的 Xray 订阅切换面板，支持刷新订阅、解析 vmess、vless、trojan、ss 节点、检测 TCP 延迟、带备份写入选中出站配置，并安全重启 Xray。',
-      },
-      {
-        title: 'Skills',
-        href: 'https://github.com/dpbs-715/skills',
-        description:
-          '一个面向 AI coding agents 的个人规则与技能仓库，将长期工程规则、任务触发型 skill packages、上游文档源、vendored skills，以及用于同步和链接本地 agent 技能目录的 TypeScript 脚本分层管理。',
       },
       {
         title: 'DPBS Resume Site',
