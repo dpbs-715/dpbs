@@ -84,6 +84,12 @@ export const homeCopy: Record<Language, HomeCopy> = {
           'A personal rules and skills repository for AI coding agents. It separates durable engineering rules, task-triggered skill packages, upstream documentation sources, vendored skills, and TypeScript scripts for syncing and linking skills into local agent directories.',
       },
       {
+        title: 'AskFlow',
+        href: 'https://github.com/dpbs-715/AskFlow',
+        description:
+          'A team review tool built with Vue, TypeScript, Hono, and SQLite. Organizers use the CLI to preview and publish questions for participants to answer independently. They can then compare responses question by question, confirm decisions, and add follow-ups without changing the shared link.',
+      },
+      {
         title: 'Vunio',
         href: 'https://github.com/dpbs-715/vunio',
         description:
@@ -148,6 +154,12 @@ export const homeCopy: Record<Language, HomeCopy> = {
         href: 'https://github.com/dpbs-715/vunio',
         description:
           '一个 Vue 3.5 + TypeScript 组件库模板，围绕 Turborepo、pnpm、VitePress 文档、共享 hooks、directives、utilities、lint 预设、changesets 和发包流程构建。',
+      },
+      {
+        title: 'AskFlow',
+        href: 'https://github.com/dpbs-715/AskFlow',
+        description:
+          '一个基于 Vue、TypeScript、Hono 和 SQLite 的团队评审工具。发起人通过命令行预览并发布确认单，参与者打开链接就能独立作答。发起人可以逐题对比意见、采纳答复，并沿用原链接继续追问。',
       },
       {
         title: 'AI Design',
