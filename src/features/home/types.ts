@@ -11,3 +11,5 @@ export type ProjectItem = {
 }
 
 export type Language = 'en' | 'zh'
+
+export type FontMode = 'hand' | 'mixed'

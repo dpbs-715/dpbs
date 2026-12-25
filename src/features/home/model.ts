@@ -1,11 +1,20 @@
-import type { ContactItem, Language, ProjectItem } from './types'
+import type { InlineHighlight } from '@/shared/ui/annotated-text'
+import type { ContactItem, FontMode, Language, ProjectItem } from './types'
 
 type HomeCopy = {
+  controls: {
+    fontModeLabel: string
+    handLabel: string
+    mixedLabel: string
+    languageLabel: string
+    replayLabel: string
+  }
   intro: {
     label: string
     name: string
     title: string
     description: string
+    highlights: InlineHighlight[]
   }
   contacts: ContactItem[]
   skillsTitle: string
@@ -14,6 +23,7 @@ type HomeCopy = {
   projects: ProjectItem[]
   summaryTitle: string
   summary: string
+  summaryHighlights: InlineHighlight[]
 }
 
 export const icpNumber = '鲁ICP备2026022066号'
@@ -53,12 +63,27 @@ const contacts: ContactItem[] = [
 
 export const homeCopy: Record<Language, HomeCopy> = {
   en: {
+    controls: {
+      fontModeLabel: 'Typography mode',
+      handLabel: 'Hand',
+      mixedLabel: 'Mixed',
+      languageLabel: 'Switch to Chinese',
+      replayLabel: 'Replay ink strokes',
+    },
     intro: {
       label: 'RESUME',
       name: 'DPBS',
       title: 'Frontend Engineer / Vue, TypeScript & Java',
       description:
         'I build enterprise frontends, component systems, and Java-backed product workflows with a strong bias toward maintainable delivery and practical AI-assisted development.',
+      highlights: [
+        {
+          phrase: 'practical AI-assisted development',
+          type: 'highlight',
+          tone: 'gold-wash',
+          multiline: true,
+        },
+      ],
     },
     contacts: [
       ...contacts,
@@ -123,14 +148,38 @@ export const homeCopy: Record<Language, HomeCopy> = {
     summaryTitle: 'Summary',
     summary:
       'Frontend engineer with 5+ years of experience across enterprise management systems, IoT dashboards, mobile mini-programs, SSR websites, and data-heavy business workflows. My early Java full-stack work with Spring Boot, MyBatis, MySQL, Redis, and Elasticsearch makes me comfortable reading backend contracts, shaping APIs with backend teams, and handling product workflows end to end. I care about reusable architecture, typed contracts, build tooling, and turning AI coding tools into a reliable part of everyday engineering.',
+    summaryHighlights: [
+      {
+        phrase: '5+ years',
+        type: 'circle',
+        tone: 'amber',
+        multiline: false,
+        padding: [3, 8],
+      },
+    ],
   },
   zh: {
+    controls: {
+      fontModeLabel: '字体模式',
+      handLabel: '全手写',
+      mixedLabel: '混排',
+      languageLabel: 'Switch to English',
+      replayLabel: '重播手绘笔迹',
+    },
     intro: {
       label: '简历',
       name: 'DPBS',
       title: '前端工程师 / Vue、TypeScript 与 Java',
       description:
         '我专注于企业级前端、组件系统，以及由 Java 后端支撑的产品流程，重视可维护交付和实用的 AI 辅助开发。',
+      highlights: [
+        {
+          phrase: '实用的 AI 辅助开发',
+          type: 'highlight',
+          tone: 'gold-wash',
+          multiline: true,
+        },
+      ],
     },
     contacts: [
       ...contacts,
@@ -195,6 +244,15 @@ export const homeCopy: Record<Language, HomeCopy> = {
     summaryTitle: '总结',
     summary:
       '拥有 5 年以上前端经验，覆盖企业管理系统、IoT 数据看板、移动端小程序、SSR 网站和数据密集型业务流程。早期 Java 全栈经历包括 Spring Boot、MyBatis、MySQL、Redis 和 Elasticsearch，这让我能更顺畅地理解后端契约、与后端团队协作设计 API，并端到端推进产品流程。我关注可复用架构、类型化契约、构建工具，以及把 AI 编码工具变成日常工程中可靠的一部分。',
+    summaryHighlights: [
+      {
+        phrase: '5 年以上',
+        type: 'circle',
+        tone: 'amber',
+        multiline: false,
+        padding: [3, 8],
+      },
+    ],
   },
 }
 
@@ -203,7 +261,11 @@ export const languageOptions: { label: string; value: Language }[] = [
   { label: '中', value: 'zh' },
 ]
 
+export const fontModeOptions: FontMode[] = ['mixed', 'hand']
+
 export const defaultLanguage: Language = 'en'
+
+export const defaultFontMode: FontMode = 'mixed'
 
 export function resolveLanguage(value: unknown): Language | null {
   if (value === 'en' || value === 'zh') {

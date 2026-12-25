@@ -10,7 +10,9 @@ export default function SectionHeading({
   return (
     <div className="flex items-center gap-4">
       <span className="font-detail text-[10px] text-[#f0c979]/55">{index}</span>
-      <h2 className="font-display text-2xl font-normal text-white">{title}</h2>
+      <h2 className="font-hand text-2xl font-normal text-white sm:text-[26px]">
+        {title}
+      </h2>
     </div>
   )
 }

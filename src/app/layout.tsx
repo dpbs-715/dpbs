@@ -15,6 +15,9 @@ export const metadata: Metadata = {
   },
 }
 
+const XIAOLAI_FONT_CSS =
+  'https://cdn.jsdelivr.net/npm/@chinese-fonts/xiaolai@3.0.0/dist/Xiaolai/result.min.css'
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -27,6 +30,19 @@ export default function RootLayout({
           httpEquiv="origin-trial"
           content={HTML_IN_CANVAS_ORIGIN_TRIAL_TOKEN}
         />
+        <link
+          rel="preload"
+          href="/fonts/Excalifont-Regular.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="preconnect"
+          href="https://cdn.jsdelivr.net"
+          crossOrigin="anonymous"
+        />
+        <link rel="stylesheet" href={XIAOLAI_FONT_CSS} />
       </head>
       <body>{children}</body>
     </html>
