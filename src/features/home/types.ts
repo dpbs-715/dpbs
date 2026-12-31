@@ -4,6 +4,11 @@ export type ContactItem = {
   href?: string
 }
 
+export type SkillGroup = {
+  category: string
+  items: string[]
+}
+
 export type ProjectItem = {
   title: string
   description: string
@@ -11,5 +16,3 @@ export type ProjectItem = {
 }
 
 export type Language = 'en' | 'zh'
-
-export type FontMode = 'hand' | 'mixed'
